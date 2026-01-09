@@ -313,7 +313,7 @@ function buildParsingBody(url: string) {
   };
 }
 
-function validateResult(result: any): Result {
+function validateResult(result: unknown): Result {
   if (!result.content?.listings || !Array.isArray(result.content.listings)) {
     throw new Error("Invalid result structure from API");
   }

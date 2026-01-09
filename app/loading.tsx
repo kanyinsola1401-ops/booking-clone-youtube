@@ -25,7 +25,7 @@
 
 // export default LoadingResults
 
-function LoadingResults() {
+export default function LoadingResults() {
   return (
     <section aria-busy="true" aria-label="Loading search results">
       <div className="mx-auto max-w-7xl">
@@ -37,3 +37,4 @@ function LoadingResults() {
     </section>
   );
 }
+
